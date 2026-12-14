@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdamClipz: short clips from streams, sent to your TikTok drafts</title>
+<meta name="description" content="AdamClipz turns approved livestream moments into vertical short clips and sends them to the creator's own TikTok drafts to review and post.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html">AdamClipz</a>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Stream clips, ready in your TikTok drafts</h1>
+  <p class="lead">AdamClipz is a clipping tool. It turns moments from livestreams it is allowed to use into vertical short videos with captions, then sends them to <strong>your own TikTok account as drafts</strong>. You review every clip and choose whether to post it.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li><strong>Clip.</strong> It only uses footage from streamer clipping campaigns the user has joined, and follows each campaign's rules.</li>
+    <li><strong>Check.</strong> Each clip is checked for length, required tags and the campaign's rules before it goes anywhere.</li>
+    <li><strong>Send to drafts.</strong> Using TikTok's Content Posting API, the clip is uploaded to the connected account's TikTok inbox. Nothing posts until the user opens TikTok, edits if they want to, and taps Post.</li>
+    <li><strong>Learn.</strong> With the user's permission, it reads view and engagement counts for that account's own videos so it can make more of the kinds of clips that do well.</li>
+  </ol>
+
+  <h2>What it uses from TikTok</h2>
+  <ul>
+    <li><strong>Login Kit</strong> (<code>user.info.basic</code>): to know which account is connected.</li>
+    <li><strong>Content Posting API</strong> (<code>video.upload</code>): to send clips to that account's drafts.</li>
+    <li><strong>Display API</strong> (<code>video.list</code>): to read view, like, comment and share counts for that account's own videos.</li>
+  </ul>
+  <p>It never posts publicly without the user, never reads other people's accounts, and never sells data. See the <a href="privacy.html">Privacy Policy</a>.</p>
+</div></main>
+<footer><div class="wrap"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a> &copy; 2026 AdamClipz</div></footer>
+</body>
+</html>

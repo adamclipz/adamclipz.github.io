@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Connect TikTok | AdamClipz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html">AdamClipz</a></div></header>
+<main><div class="wrap">
+  <h1 id="title">Almost done</h1>
+  <p id="msg">Copy the address below and paste it into the AdamClipz window on your computer to finish connecting your TikTok account.</p>
+  <span class="url" id="url"></span>
+  <button id="copy" type="button">Copy address</button>
+  <p class="note" style="margin-top:24px">This page doesn't send anything anywhere. The code in the address only works once and expires in a few minutes.</p>
+</div></main>
+<script>
+  var here = window.location.href;
+  document.getElementById('url').textContent = here;
+  var p = new URLSearchParams(window.location.search);
+  if (p.get('error')) {
+    document.getElementById('title').textContent = 'TikTok didn’t connect';
+    document.getElementById('msg').textContent = 'TikTok said: ' + (p.get('error_description') || p.get('error')) + '. Go back to your computer and run the login again.';
+  }
+  document.getElementById('copy').addEventListener('click', function () {
+    navigator.clipboard.writeText(here).then(function () { document.getElementById('copy').textContent = 'Copied'; });
+  });
+</script>
+</body>
+</html>
